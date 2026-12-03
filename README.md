@@ -1,10 +1,27 @@
-# whip-247 by PureFX
+<p align="center">
+  <a href="https://purefx.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/purefx-whip-dark.svg">
+      <img alt="PureFX, works with WHIP" src="docs/brand/purefx-whip-light.svg" width="420">
+    </picture>
+  </a>
+</p>
+
+<h3 align="center">whip-247</h3>
+<p align="center"><b>Every 24/7 and LTD store in GTA V, shopped by hand.</b></p>
+
+<p align="center">
+  <a href="https://github.com/fozenistaken/pure-whip247/releases/latest"><img alt="Download" src="https://img.shields.io/badge/Download-latest-ff7aa8?style=for-the-badge&labelColor=0a0a0b"></a>
+  <a href="https://discord.purefx.dev"><img alt="Discord: help and updates" src="https://img.shields.io/badge/Discord-help-ff7aa8?style=for-the-badge&logo=discord&logoColor=white&labelColor=0a0a0b"></a>
+  <a href="https://purefx.dev"><img alt="More scripts: purefx.dev" src="https://img.shields.io/badge/More_scripts-purefx.dev-ff7aa8?style=for-the-badge&labelColor=0a0a0b"></a>
+</p>
+
+<p align="center"><sub>Free · CC BY-NC-SA 4.0<br>Not affiliated with <a href="https://whipfx.net">WHIP</a> or WHIPFX; not official.</sub></p>
 
 > Works on **FiveM Legacy** and **GTA V Enhanced**: each release has a download for each. A git clone is the Legacy
 > build; on Enhanced use `pure-247-enhanced.zip`.
 
-Every 24/7 and LTD store in GTA V, shopped by hand on the [WHIP](https://whipfx.net) FiveM framework. Take the goods
-off the game's own racks, carry them in your hands or in a wire basket from the stack by the door, and pay the clerk
+Take the goods off the game's own racks, carry them in your hands or in a wire basket from the stack by the door, and pay the clerk
 in cash or by card. No shop screen: you walk the aisles.
 
 https://github.com/user-attachments/assets/e490c04f-1520-4981-a981-38f74e453cd8
@@ -19,6 +36,9 @@ The trailer is rendered in Blender from the resource's own animations, in GTA's 
 | ![The clerk takes a pack off the rack behind the counter and hands it over](docs/clerk.gif) | ![Paying at the till](docs/pay.gif) |
 
 ## What it does
+
+> [!NOTE]
+> Checked with WHIP's scanner against whip_core 1.6.1. The 1.1 features (shoplifting, the shopper NPC and the police calls) have not been tried in game yet.
 
 - **All 14 stores.** The nine 24/7 Supermarkets and five LTD Gasoline stations of GTA V, each with a clerk behind the
   tills (a WHIP NPC) and a map icon.
@@ -83,3 +103,10 @@ sell it. The basket model and the animation clips in `stream/` and `enhanced/` a
 Games; see [CREDITS.md](CREDITS.md).
 
 By fozen ([PureFX](https://purefx.dev)).
+
+---
+
+<p align="center">
+  <sub>Free, by <a href="https://purefx.dev">PureFX</a>. Made by fozen. More scripts at <a href="https://purefx.dev">purefx.dev</a> · help at <a href="https://discord.purefx.dev">discord.purefx.dev</a></sub><br>
+  <sub>PureFX is not affiliated with, approved, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA V are their trademarks.</sub>
+</p>
