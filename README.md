@@ -38,7 +38,7 @@ The trailer is rendered in Blender from the resource's own animations, in GTA's 
 ## What it does
 
 > [!NOTE]
-> Checked with WHIP's scanner against whip_core 1.6.1. The 1.1 features (shoplifting, the shopper NPC and the police calls) have not been tried in game yet.
+> Checked with WHIP's scanner against whip_core 1.6.2. The 1.1 features (shoplifting, the shopper NPC and the police calls) have not been tried in game yet.
 
 - **All 14 stores.** The nine 24/7 Supermarkets and five LTD Gasoline stations of GTA V, each with a clerk behind the
   tills (a WHIP NPC) and a map icon.
@@ -75,7 +75,7 @@ The trailer is rendered in Blender from the resource's own animations, in GTA's 
 
 ## Install
 
-1. Requires `whip_core` 1.0 or newer, and `whip_media_props` (installed with WHIP) for the item pictures.
+1. Requires `whip_core` 1.6.2 or newer, and `whip_media_props` (installed with WHIP) for the item pictures.
 2. Download `pure-247-legacy.zip` (FiveM Legacy) or `pure-247-enhanced.zip` (GTA V Enhanced) from
    [Releases](https://github.com/fozenistaken/pure-whip247/releases/latest). Each unpacks as `pure-247`; keep that
    name (a GitHub source ZIP unpacks as `pure-whip247-main`: rename it).

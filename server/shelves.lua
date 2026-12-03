@@ -153,7 +153,7 @@ local function steal(src, b)
     if #lines == 0 then return end
     local kept = {}
     for _, l in ipairs(lines) do
-        if exports.whip_core:AddItem(src, l.item, l.qty, nil, { reason = '24/7 shoplifted', noDrop = true }) then
+        if exports.whip_core:AddItem(src, l.item, l.qty, false, { reason = '24/7 shoplifted', noDrop = true }) then
             kept[#kept + 1] = l
         end
     end
@@ -275,7 +275,7 @@ pay = function(src, option)
 
     local undelivered, bought = 0, {}
     for _, l in ipairs(lines) do
-        local where = exports.whip_core:AddItem(src, l.item, l.qty, nil, { reason = '24/7 shelf purchase', noDrop = true })
+        local where = exports.whip_core:AddItem(src, l.item, l.qty, false, { reason = '24/7 shelf purchase', noDrop = true })
         if where then
             bought[#bought + 1] = { itemKey = l.item, price = l.price, amount = l.qty }
         else
